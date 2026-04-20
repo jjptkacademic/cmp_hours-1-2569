@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8"/>
+<title>ตรวจชั่วโมงแต่ละชั้น 1/2569</title>
+<style>
+body{font-family:'Sarabun',Arial,sans-serif;margin:1.5rem;background:#f1f5f9;color:#1e293b}
+h1{margin-bottom:.3rem}
+.nav{display:flex;flex-wrap:wrap;gap:.35rem;margin-bottom:1.4rem;
+     position:sticky;top:0;background:#f1f5f9;padding:.45rem 0;z-index:10;
+     border-bottom:1px solid #cbd5e1}
+.nav a{padding:.3rem .9rem;border-radius:6px;background:#fff;
+       border:1px solid #cbd5e1;font-size:.85rem;text-decoration:none;
+       color:#0f172a;font-weight:700}
+.nav a:hover{background:#0f62fe;color:#fff}
+.grade-card{background:#fff;border-radius:10px;box-shadow:0 2px 6px rgba(0,0,0,.07);
+            margin-bottom:2rem;overflow:hidden}
+.grade-header{padding:.7rem 1.1rem;font-weight:700;font-size:1rem;background:#e0e7ff;
+              display:flex;align-items:center;gap:.7rem;flex-wrap:wrap}
+.grade-badge{background:#4f46e5;color:#fff;border-radius:20px;
+             padding:.1rem .7rem;font-size:.85rem}
+.load-badge{display:inline-block;border-radius:8px;padding:.1rem .5rem;
+            font-size:.78rem;margin:.1rem}
+.card-body{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:.8rem}
+th,td{border:1px solid #e2e8f0;padding:.3rem .4rem;text-align:center;white-space:nowrap}
+th{background:#f8fafc;font-weight:700;font-size:.75rem}
+th.room-head{background:#f0f9ff;font-size:.7rem;color:#0369a1}
+td.subinfo{text-align:left;padding:.4rem .6rem;min-width:180px;white-space:normal}
+.subname{display:block;font-weight:700;font-size:.83rem}
+.subcode{display:inline;font-size:.72rem;color:#64748b;margin-right:.3rem}
+.subteacher{display:block;font-size:.72rem;color:#475569;margin-top:.1rem}
+td.assigned{background:#f0fdf4;vertical-align:top;padding:.3rem}
+td.empty{color:#cbd5e1;background:#fafafa;font-size:.9rem}
+.assign-id{font-size:.7rem;color:#64748b}
+.assign-periods{font-weight:700;color:#15803d;font-size:.85rem;margin-left:.2rem}
+.assign-room{font-size:.68rem;color:#475569;margin-top:.1rem;white-space:normal;
+             max-width:90px;word-break:break-all}
+td.periods-cell{font-weight:700;color:#0f62fe;font-size:.85rem}
+td.special-cell{font-size:.72rem;color:#64748b;text-align:left;padding:.3rem .4rem;
+                white-space:normal;min-width:110px}
+td.special-cell.sp-req{color:#dc2626;font-weight:600;background:#fff7f7}
+tr.total-row td{border-top:2px solid #94a3b8;font-size:.85rem;text-align:center}
+tr:nth-child(even) td{background:#fafbfc}
+tr.total-row td{background:inherit !important}
+tr:hover td:not(.empty){filter:brightness(.97)}
+</style>
+</head>
+<body>
+<h1>ตรวจชั่วโมงแต่ละชั้น — ภาคเรียนที่ 1/2569</h1>
+<p style="color:#64748b;font-size:.85rem;margin-bottom:.4rem">
+  🟢 ≤27 ปกติ &nbsp;|&nbsp; 🔵 28–31 สูงขึ้น &nbsp;|&nbsp; 🔴 ≥32 สูงมาก &nbsp;|&nbsp; 🟡 ≤22 เบา
+</p>
+<div class="nav">
+<a href="#g1">ม.1 (3 ห้อง)</a>
+<a href="#g2">ม.2 (3 ห้อง)</a>
+<a href="#g3">ม.3 (4 ห้อง)</a>
+<a href="#g4">ม.4 (3 ห้อง)</a>
+<a href="#g5">ม.5 (3 ห้อง)</a>
+<a href="#g6">ม.6 (3 ห้อง)</a>
+</div>
+<div class="grade-card" id="g1">
+<div class="grade-header"><span class="grade-badge">ม.1</span><span>14 วิชา / 42 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#dcfce7">ม.1/1: <b>26</b></span> <span class="load-badge" style="background:#dcfce7">ม.1/2: <b>26</b></span> <span class="load-badge" style="background:#dcfce7">ม.1/3: <b>26</b></span></span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.1/1</th>
+<th>ม.1/2</th>
+<th>ม.1/3</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก21901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#700</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#701</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#702</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค21101)</span><span class="subteacher">นาย วรพจน์ ประยูรวงค์</span></td>
+<td class="assigned"><span class="assign-id">#210</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#211</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#212</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">งานประดิษฐ์ 1</span><span class="subcode">(ง21201)</span><span class="subteacher">นาย วรยุทธ พลเสน</span></td>
+<td class="assigned"><span class="assign-id">#563</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="assigned"><span class="assign-id">#564</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="assigned"><span class="assign-id">#565</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ดนตรี-นาฏศิลป์ 1</span><span class="subcode">(ศ21103)</span><span class="subteacher">นางสาว ทิพย์ธิดา นุชสมบุญ</span></td>
+<td class="assigned"><span class="assign-id">#616</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#617</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#618</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ทัศนศิลป์ 1</span><span class="subcode">(ศ21101)</span><span class="subteacher">นาย ประพัฒน์ นิสสัย</span></td>
+<td class="assigned"><span class="assign-id">#600</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#601</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#602</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ประวัติศาสตร์</span><span class="subcode">(ส21103)</span><span class="subteacher">นาย คงฤทธิ์ นันทบุตร</span></td>
+<td class="assigned"><span class="assign-id">#356</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#357</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#358</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ21103)</span><span class="subteacher">นางสาว กุลภัสสรณ์ ตนภู</span></td>
+<td class="assigned"><span class="assign-id">#679</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#680</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#681</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ21101)</span><span class="subteacher">นาง วิชญา พุ่มพวง</span></td>
+<td class="assigned"><span class="assign-id">#450</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#451</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#452</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ21201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#469</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#470</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#471</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท21101)</span><span class="subteacher">นาง สุพรรษา อังคสุทธิพงษ์</span></td>
+<td class="assigned"><span class="assign-id">#310</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#311</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#312</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ</span><span class="subcode">(ว21103)</span><span class="subteacher">นาย กิตติกร สุวรรณประทีป</span></td>
+<td class="assigned"><span class="assign-id">#29</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#30</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#31</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์ 1</span><span class="subcode">(ว 21101)</span><span class="subteacher">นางสาว พัชรา แก้วปากเปาะ</span></td>
+<td class="assigned"><span class="assign-id">#13</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการเคมี 126</div></td>
+<td class="assigned"><span class="assign-id">#14</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการเคมี 126</div></td>
+<td class="assigned"><span class="assign-id">#15</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการเคมี 126</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส21101)</span><span class="subteacher">นางสาว เขมจิรา ใจรื่น</span></td>
+<td class="assigned"><span class="assign-id">#359</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#360</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#361</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ21101)</span><span class="subteacher">นางสาว กุลภัสสรณ์ ตนภู</span></td>
+<td class="assigned"><span class="assign-id">#676</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#677</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#678</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">26</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">26</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">26</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="grade-card" id="g2">
+<div class="grade-header"><span class="grade-badge">ม.2</span><span>17 วิชา / 45 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#dcfce7">ม.2/1: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.2/2: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.2/3: <b>27</b></span></span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.2/1</th>
+<th>ม.2/2</th>
+<th>ม.2/3</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก22901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#703</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#704</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#705</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ขยายพันธุ์พืช</span><span class="subcode">(ง22201)</span><span class="subteacher">นาย วรยุทธ พลเสน</span></td>
+<td class="assigned"><span class="assign-id">#566</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="assigned"><span class="assign-id">#567</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="assigned"><span class="assign-id">#568</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค22101)</span><span class="subteacher">นาง บุพผา ฉัยยะ</span></td>
+<td class="assigned"><span class="assign-id">#204</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค22101)</span><span class="subteacher">นางสาว ฐาปนี ชานุ</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#205</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#206</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ดนตรี-นาฏศิลป์ 2</span><span class="subcode">(ศ22103)</span><span class="subteacher">นางสาว ทิพย์ธิดา นุชสมบุญ</span></td>
+<td class="assigned"><span class="assign-id">#619</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#620</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#621</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ทััศนศิลป์ 2</span><span class="subcode">(ศ22101)</span><span class="subteacher">นาย ประพัฒน์ นิสสัย</span></td>
+<td class="assigned"><span class="assign-id">#603</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#604</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#605</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ประวัติศาสตร์</span><span class="subcode">(ส22103)</span><span class="subteacher">นางสาว เขมจิรา ใจรื่น</span></td>
+<td class="assigned"><span class="assign-id">#362</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#363</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#364</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ22103)</span><span class="subteacher">นางสาว กุลภัสสรณ์ ตนภู</span></td>
+<td class="assigned"><span class="assign-id">#685</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#686</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#687</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาจีน</span><span class="subcode">(จ22201)</span><span class="subteacher">นาง ชลดา แหลมน้อย</span></td>
+<td class="assigned"><span class="assign-id">#488</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#489</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#490</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ22101)</span><span class="subteacher">นางสาว ศศิวิมล จันทรักษา</span></td>
+<td class="assigned"><span class="assign-id">#463</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#464</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#465</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ22201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#472</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#473</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#474</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท22101)</span><span class="subteacher">นาง พรพรรณ สุจิตต์มาลี</span></td>
+<td class="assigned"><span class="assign-id">#300</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#301</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#302</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ</span><span class="subcode">(ว22103)</span><span class="subteacher">นาง สุวรรณา มาลัยเล็ก</span></td>
+<td class="assigned"><span class="assign-id">#48</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#49</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#50</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์</span><span class="subcode">(ว22101)</span><span class="subteacher">นางสาว ธัญจิรา เครือพีระครุฑ</span></td>
+<td class="assigned"><span class="assign-id">#24</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการชีววิทยา 128</div></td>
+<td class="assigned"><span class="assign-id">#25</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการชีววิทยา 128</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์ 3</span><span class="subcode">(ว 22101)</span><span class="subteacher">นางสาว พัชรา แก้วปากเปาะ</span></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#16</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการเคมี 126</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส22101)</span><span class="subteacher">นางสาว อรอนงค์ สว่างลาภ</span></td>
+<td class="assigned"><span class="assign-id">#375</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#376</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#377</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ22101)</span><span class="subteacher">นางสาว กุลภัสสรณ์ ตนภู</span></td>
+<td class="assigned"><span class="assign-id">#682</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#683</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#684</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="grade-card" id="g3">
+<div class="grade-header"><span class="grade-badge">ม.3</span><span>17 วิชา / 60 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#dcfce7">ม.3/1: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.3/2: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.3/3: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.3/4: <b>27</b></span></span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.3/1</th>
+<th>ม.3/2</th>
+<th>ม.3/3</th>
+<th>ม.3/4</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก23901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#706</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#707</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#708</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#709</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค23101)</span><span class="subteacher">นาง บุพผา ฉัยยะ</span></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#200</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค23101)</span><span class="subteacher">นาย วรพจน์ ประยูรวงค์</span></td>
+<td class="assigned"><span class="assign-id">#213</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#214</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#215</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ดนตรี-นาฏศิลป์ 3</span><span class="subcode">(ศ23103)</span><span class="subteacher">นางสาว ทิพย์ธิดา นุชสมบุญ</span></td>
+<td class="assigned"><span class="assign-id">#622</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#623</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#624</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#625</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ทัศนศิิลป์ 3</span><span class="subcode">(ศ23101)</span><span class="subteacher">นาย ประพัฒน์ นิสสัย</span></td>
+<td class="assigned"><span class="assign-id">#606</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#607</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#608</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#609</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ประวัติศาสตร์</span><span class="subcode">(ส23103)</span><span class="subteacher">นางสาว อรอนงค์ สว่างลาภ</span></td>
+<td class="assigned"><span class="assign-id">#378</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#379</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#380</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#381</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ23103)</span><span class="subteacher">นาย ดนุพล อุดมรัตน์</span></td>
+<td class="assigned"><span class="assign-id">#650</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#651</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#652</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#653</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาจีน</span><span class="subcode">(จ23201)</span><span class="subteacher">นาง ชลดา แหลมน้อย</span></td>
+<td class="assigned"><span class="assign-id">#491</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#492</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#493</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#494</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ23101)</span><span class="subteacher">นางสาว เมจิน มิ่งมิตรสุภาพร</span></td>
+<td class="assigned"><span class="assign-id">#456</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#457</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#458</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#459</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ23201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#475</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#476</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#477</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#478</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท23101)</span><span class="subteacher">นาง พรพรรณ สุจิตต์มาลี</span></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#303</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท23101)</span><span class="subteacher">นาง สุพรรษา อังคสุทธิพงษ์</span></td>
+<td class="assigned"><span class="assign-id">#313</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#314</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#315</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ 3</span><span class="subcode">(ว23103)</span><span class="subteacher">นาย นิคม แก้วเจิม</span></td>
+<td class="assigned"><span class="assign-id">#36</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#37</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#38</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="assigned"><span class="assign-id">#39</span><span class="assign-periods">• 2</span><div class="assign-room">ห้อง coding</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์ 5</span><span class="subcode">(ว 323101)</span><span class="subteacher">นางสาว ขนิษฐา เกษแก้ว</span></td>
+<td class="assigned"><span class="assign-id">#2</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="assigned"><span class="assign-id">#3</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="assigned"><span class="assign-id">#4</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="assigned"><span class="assign-id">#5</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส23101)</span><span class="subteacher">นางสาว จิราภรณ์ ปานประเสริฐ</span></td>
+<td class="assigned"><span class="assign-id">#368</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#369</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#370</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#371</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ23101)</span><span class="subteacher">นางสาว ขวัญฤทัย เกษหอม</span></td>
+<td class="assigned"><span class="assign-id">#663</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#664</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#665</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#666</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">เกษตรพอเพียง</span><span class="subcode">(ง23201)</span><span class="subteacher">นางสาว อัญชลี ทองเหมือน</span></td>
+<td class="assigned"><span class="assign-id">#550</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#551</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#552</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#553</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="grade-card" id="g4">
+<div class="grade-header"><span class="grade-badge">ม.4</span><span>20 วิชา / 46 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#fee2e2">ม.4/1: <b>34</b></span> <span class="load-badge" style="background:#dcfce7">ม.4/2: <b>25</b></span> <span class="load-badge" style="background:#dcfce7">ม.4/3: <b>23</b></span> ⚠️</span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.4/1</th>
+<th>ม.4/2</th>
+<th>ม.4/3</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">การงานอาชีพ</span><span class="subcode">(ง31102)</span><span class="subteacher">นาย วรยุทธ พลเสน</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#569</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="assigned"><span class="assign-id">#570</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (งานไฟฟ้า)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">การพัฒนาเว็บ</span><span class="subcode">(ว31281)</span><span class="subteacher">นาง สุวรรณา มาลัยเล็ก</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#44</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก31901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#710</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#711</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#712</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค31101)</span><span class="subteacher">นางสาว ศิริกัลยา โฆสิตมาน</span></td>
+<td class="assigned"><span class="assign-id">#216</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#217</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#218</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค31201)</span><span class="subteacher">นางสาว ศิริกัลยา โฆสิตมาน</span></td>
+<td class="assigned"><span class="assign-id">#219</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ชีววิทยา</span><span class="subcode">(ว 30241)</span><span class="subteacher">นางสาว วราพร ชูเส้นผม</span></td>
+<td class="assigned"><span class="assign-id">#7</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ประวัติศาสตร์</span><span class="subcode">(ส31103)</span><span class="subteacher">นางสาว อรอนงค์ สว่างลาภ</span></td>
+<td class="assigned"><span class="assign-id">#382</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#383</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#384</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ31103)</span><span class="subteacher">นาย ดนุพล อุดมรัตน์</span></td>
+<td class="assigned"><span class="assign-id">#654</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#655</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#656</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ฟิสิกส์ 1</span><span class="subcode">(ว30201)</span><span class="subteacher">นางสาว ขนิษฐา เกษแก้ว</span></td>
+<td class="assigned"><span class="assign-id">#1</span><span class="assign-periods">• 4</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">4</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาจีน</span><span class="subcode">(จ30201)</span><span class="subteacher">นาง ชลดา แหลมน้อย</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#495</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#496</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ31101)</span><span class="subteacher">นาง วิชญา พุ่มพวง</span></td>
+<td class="assigned"><span class="assign-id">#453</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#454</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#455</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ31201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#479</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#480</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#481</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท31101)</span><span class="subteacher">นาง พรพรรณ สุจิตต์มาลี</span></td>
+<td class="assigned"><span class="assign-id">#304</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#305</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#306</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ</span><span class="subcode">(ว31103)</span><span class="subteacher">นาง สุวรรณา มาลัยเล็ก</span></td>
+<td class="assigned"><span class="assign-id">#45</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#46</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#47</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์กายภาพ</span><span class="subcode">(ว 30102)</span><span class="subteacher">นางสาว ขนิษฐา เกษแก้ว</span></td>
+<td class="assigned"><span class="assign-id">#6</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 121</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์ชีวภาพ</span><span class="subcode">(ว 30103)</span><span class="subteacher">นางสาว วราพร ชูเส้นผม</span></td>
+<td class="assigned"><span class="assign-id">#10</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="assigned"><span class="assign-id">#11</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="assigned"><span class="assign-id">#12</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ศิลปะ</span><span class="subcode">(ศ31101)</span><span class="subteacher">นาย ประพัฒน์ นิสสัย</span></td>
+<td class="assigned"><span class="assign-id">#610</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#611</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#612</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส31101)</span><span class="subteacher">นางสาว จิราภรณ์ ปานประเสริฐ</span></td>
+<td class="assigned"><span class="assign-id">#372</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#373</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#374</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ31101)</span><span class="subteacher">นางสาว ขวัญฤทัย เกษหอม</span></td>
+<td class="assigned"><span class="assign-id">#667</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#668</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#669</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">เคมี1</span><span class="subcode">(ว30221)</span><span class="subteacher">นางสาว ธัญจิรา เครือพีระครุฑ</span></td>
+<td class="assigned"><span class="assign-id">#26</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการชีววิทยา 128</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#fee2e2;font-weight:700;font-size:.95rem">34</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">25</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">23</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="grade-card" id="g5">
+<div class="grade-header"><span class="grade-badge">ม.5</span><span>21 วิชา / 50 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#fee2e2">ม.5/1: <b>32</b></span> <span class="load-badge" style="background:#dcfce7">ม.5/2: <b>27</b></span> <span class="load-badge" style="background:#dcfce7">ม.5/3: <b>25</b></span> ⚠️</span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.5/1</th>
+<th>ม.5/2</th>
+<th>ม.5/3</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">การงานอาชีพ</span><span class="subcode">(ง32101)</span><span class="subteacher">นางสาว อัญชลี ทองเหมือน</span></td>
+<td class="assigned"><span class="assign-id">#554</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#555</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#556</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">การจัดการฐานข้อมูล 1</span><span class="subcode">(ว32281)</span><span class="subteacher">นาย นิคม แก้วเจิม</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#43</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก32901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#713</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#714</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#715</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค32101)</span><span class="subteacher">นาง บุพผา ฉัยยะ</span></td>
+<td class="assigned"><span class="assign-id">#201</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#202</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#203</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค32201)</span><span class="subteacher">นางสาว ศิริกัลยา โฆสิตมาน</span></td>
+<td class="assigned"><span class="assign-id">#220</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">งานประดิษฐ์1</span><span class="subcode">(ง33202)</span><span class="subteacher">นางสาว อัญชลี ทองเหมือน</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#559</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#560</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ชีววิทยา</span><span class="subcode">(ว 30243)</span><span class="subteacher">นางสาว วราพร ชูเส้นผม</span></td>
+<td class="assigned"><span class="assign-id">#8</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ดนตรี-นาฏศิลป์</span><span class="subcode">(ศ32103)</span><span class="subteacher">นางสาว ทิพย์ธิดา นุชสมบุญ</span></td>
+<td class="assigned"><span class="assign-id">#626</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#627</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#628</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ประวัติศาสตร์</span><span class="subcode">(ส32103)</span><span class="subteacher">นางสาว เขมจิรา ใจรื่น</span></td>
+<td class="assigned"><span class="assign-id">#365</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#366</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#367</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ32103)</span><span class="subteacher">นาย ดนุพล อุดมรัตน์</span></td>
+<td class="assigned"><span class="assign-id">#657</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#658</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#659</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ฟิสิกส์ 3</span><span class="subcode">(ว30203)</span><span class="subteacher">นางสาว พิมพกานต์ แก้วอัมพร</span></td>
+<td class="assigned"><span class="assign-id">#18</span><span class="assign-periods">• 4</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">4</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาจีน</span><span class="subcode">(จ30203)</span><span class="subteacher">นาง ชลดา แหลมน้อย</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#497</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#498</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ32101)</span><span class="subteacher">นางสาว ศศิวิมล จันทรักษา</span></td>
+<td class="assigned"><span class="assign-id">#466</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#467</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#468</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ32201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#482</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#483</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#484</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท32101)</span><span class="subteacher">นาง สุพรรษา อังคสุทธิพงษ์</span></td>
+<td class="assigned"><span class="assign-id">#316</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#317</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="assigned"><span class="assign-id">#318</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องสมุด</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ 5</span><span class="subcode">(ว32103)</span><span class="subteacher">นาย นิคม แก้วเจิม</span></td>
+<td class="assigned"><span class="assign-id">#40</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#41</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#42</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์กายภาพ 2</span><span class="subcode">(ว32102)</span><span class="subteacher">นางสาว พิมพกานต์ แก้วอัมพร</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#19</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="assigned"><span class="assign-id">#20</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ศิิลปะ</span><span class="subcode">(ศ32101)</span><span class="subteacher">นาย ประพัฒน์ นิสสัย</span></td>
+<td class="assigned"><span class="assign-id">#613</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#614</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#615</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส32101)</span><span class="subteacher">นาย คงฤทธิ์ นันทบุตร</span></td>
+<td class="assigned"><span class="assign-id">#350</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#351</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#352</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ32101)</span><span class="subteacher">นางสาว ขวัญฤทัย เกษหอม</span></td>
+<td class="assigned"><span class="assign-id">#670</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#671</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#672</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">เคมี3</span><span class="subcode">(ว30223)</span><span class="subteacher">นางสาว ธัญจิรา เครือพีระครุฑ</span></td>
+<td class="assigned"><span class="assign-id">#27</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการชีววิทยา 128</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#fee2e2;font-weight:700;font-size:.95rem">32</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">27</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">25</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+<div class="grade-card" id="g6">
+<div class="grade-header"><span class="grade-badge">ม.6</span><span>21 วิชา / 45 assignments</span><span style="margin-left:auto"><span class="load-badge" style="background:#fee2e2">ม.6/1: <b>32</b></span> <span class="load-badge" style="background:#dcfce7">ม.6/2: <b>24</b></span> <span class="load-badge" style="background:#fef3c7">ม.6/3: <b>22</b></span> ⚠️</span></div>
+<div class="card-body"><table><thead>
+<tr>
+<th rowspan="2" style="min-width:160px">วิชา (รหัส)<br>ผู้สอน</th>
+<th>ม.6/1</th>
+<th>ม.6/2</th>
+<th>ม.6/3</th>
+<th rowspan="2">คาบ/<br>สัปดาห์</th>
+<th rowspan="2" style="min-width:120px">หมายเหตุ</th>
+</tr><tr>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+<th class="room-head">ห้อง</th>
+</tr></thead><tbody>
+<tr>
+<td class="subinfo"><span class="subname">การงานอาชีพ</span><span class="subcode">(ง33101)</span><span class="subteacher">นางสาว อัญชลี ทองเหมือน</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#557</span><span class="assign-periods">• 1</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#558</span><span class="assign-periods">• 1</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">การงานอาชีพ</span><span class="subcode">(ง33101)</span><span class="subteacher">นาย วรยุทธ พลเสน</span></td>
+<td class="assigned"><span class="assign-id">#571</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">การแปรรูปผลิตภัณฑ์</span><span class="subcode">(ง33203)</span><span class="subteacher">นางสาว อัญชลี ทองเหมือน</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#561</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="assigned"><span class="assign-id">#562</span><span class="assign-periods">• 2</span><div class="assign-room">โรงฝึกงาน 2 ชั้น (เกษตร)</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">กิจกรรมแนะแนว</span><span class="subcode">(ก33901)</span><span class="subteacher">นางสาว นภัสวรรณ สุดสวาสดิ์</span></td>
+<td class="assigned"><span class="assign-id">#716</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#717</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="assigned"><span class="assign-id">#718</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องแนะแนว</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค33101)</span><span class="subteacher">นางสาว ฐาปนี ชานุ</span></td>
+<td class="assigned"><span class="assign-id">#207</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#208</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#209</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">คณิตศาสตร์</span><span class="subcode">(ค33201)</span><span class="subteacher">นางสาว ศิริกัลยา โฆสิตมาน</span></td>
+<td class="assigned"><span class="assign-id">#221</span><span class="assign-periods">• 3</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ชีววิทยา</span><span class="subcode">(ว 30245)</span><span class="subteacher">นางสาว วราพร ชูเส้นผม</span></td>
+<td class="assigned"><span class="assign-id">#9</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการวิทย์ 123</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ดนตรี-นาฏศิลป์</span><span class="subcode">(ศ33101)</span><span class="subteacher">นางสาว ทิพย์ธิดา นุชสมบุญ</span></td>
+<td class="assigned"><span class="assign-id">#629</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#630</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="assigned"><span class="assign-id">#631</span><span class="assign-periods">• 1</span><div class="assign-room">ห้องดนตรี</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">พลศึกษา</span><span class="subcode">(พ33103)</span><span class="subteacher">นาย ดนุพล อุดมรัตน์</span></td>
+<td class="assigned"><span class="assign-id">#660</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#661</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#662</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ฟิสิกส์ 5</span><span class="subcode">(ว30205)</span><span class="subteacher">นางสาว พิมพกานต์ แก้วอัมพร</span></td>
+<td class="assigned"><span class="assign-id">#21</span><span class="assign-periods">• 4</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">4</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาจีน</span><span class="subcode">(จ30205)</span><span class="subteacher">นาง ชลดา แหลมน้อย</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#499</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#500</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษพื้นฐาน</span><span class="subcode">(อ33101)</span><span class="subteacher">นางสาว เมจิน มิ่งมิตรสุภาพร</span></td>
+<td class="assigned"><span class="assign-id">#460</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#461</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#462</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาอังกฤษฟัง-พูด</span><span class="subcode">(อ33201)</span><span class="subteacher">Mr. Muhammad Hamza Ansari</span></td>
+<td class="assigned"><span class="assign-id">#485</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#486</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#487</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">ภาษาไทย</span><span class="subcode">(ท33101)</span><span class="subteacher">นาง พรพรรณ สุจิตต์มาลี</span></td>
+<td class="assigned"><span class="assign-id">#307</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#308</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#309</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาการคำนวณ</span><span class="subcode">(ว33103)</span><span class="subteacher">นาย กิตติกร สุวรรณประทีป</span></td>
+<td class="assigned"><span class="assign-id">#32</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#33</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#34</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์โลกและอวกาศ</span><span class="subcode">(ว30104)</span><span class="subteacher">นางสาว พัชรา แก้วปากเปาะ</span></td>
+<td class="assigned"><span class="assign-id">#17</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการเคมี 126</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">วิทยาศาสตร์โลกและอวกาศ</span><span class="subcode">(ว30104)</span><span class="subteacher">นางสาว พิมพกานต์ แก้วอัมพร</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#22</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="assigned"><span class="assign-id">#23</span><span class="assign-periods">• 2</span><div class="assign-room">ห้องปฏิบัติการฟิสิกส์ 127</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สังคมศึกษา</span><span class="subcode">(ส33101)</span><span class="subteacher">นาย คงฤทธิ์ นันทบุตร</span></td>
+<td class="assigned"><span class="assign-id">#353</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#354</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#355</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">สุขศึกษา</span><span class="subcode">(พ33101)</span><span class="subteacher">นางสาว ขวัญฤทัย เกษหอม</span></td>
+<td class="assigned"><span class="assign-id">#673</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#674</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="assigned"><span class="assign-id">#675</span><span class="assign-periods">• 1</span><div class="assign-room">HR</div></td>
+<td class="periods-cell">1</td>
+<td class="special-cell">—</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">เคมี5</span><span class="subcode">(ว30225)</span><span class="subteacher">นางสาว ธัญจิรา เครือพีระครุฑ</span></td>
+<td class="assigned"><span class="assign-id">#28</span><span class="assign-periods">• 3</span><div class="assign-room">ห้องปฏิบัติการชีววิทยา 128</div></td>
+<td class="empty">—</td>
+<td class="empty">—</td>
+<td class="periods-cell">3</td>
+<td class="special-cell sp-req">ต้องมีคาบคู่ติดกัน</td>
+</tr>
+<tr>
+<td class="subinfo"><span class="subname">เทคโนโลยีดิจิทัล</span><span class="subcode">(ว33104)</span><span class="subteacher">นาย กิตติกร สุวรรณประทีป</span></td>
+<td class="empty">—</td>
+<td class="assigned"><span class="assign-id">#35</span><span class="assign-periods">• 2</span><div class="assign-room">HR</div></td>
+<td class="empty">—</td>
+<td class="periods-cell">2</td>
+<td class="special-cell">—</td>
+</tr>
+<tr class="total-row">
+<td><b>รวมชั่วโมง/สัปดาห์</b></td>
+<td style="background:#fee2e2;font-weight:700;font-size:.95rem">32</td>
+<td style="background:#dcfce7;font-weight:700;font-size:.95rem">24</td>
+<td style="background:#fef3c7;font-weight:700;font-size:.95rem">22</td>
+<td colspan="2"></td>
+</tr>
+</tbody></table></div>
+</div>
+</body></html>
